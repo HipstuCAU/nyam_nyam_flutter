@@ -43,7 +43,7 @@ dependencies:
   fluttertoast: ^10.0.2
   google_mobile_ads: ^9.2.0
   flutter_dotenv: ^6.0.2
-  material_ui: ^1.11.1
+  material_ui: ^1.14.0
   cupertino_ui: ^1.1.7
 
 dev_dependencies:
