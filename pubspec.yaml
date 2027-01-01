@@ -44,7 +44,7 @@ dependencies:
   google_mobile_ads: ^9.2.0
   flutter_dotenv: ^6.0.2
   material_ui: ^1.11.1
-  cupertino_ui: ^1.1.7
+  cupertino_ui: ^1.1.8
 
 dev_dependencies:
   flutter_test:
